@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARBORÉ HOMES｜木と暮らす、森と生きる。</title>
+  <meta name="description" content="国産無垢材にこだわった自然素材100%の注文住宅。長野県松本市を拠点に、累計650棟の実績を持つARBORÉ HOMESが、あなただけの家をつくります。">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* TOP only */
+    .stats { background: var(--green-dark); padding: 56px 0; }
+    .stats-inner {
+      max-width: var(--max-w); margin: 0 auto; padding: 0 48px;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      divide-x: 1px solid rgba(255,255,255,0.1);
+    }
+    .stat-item {
+      text-align: center;
+      padding: 0 20px;
+      border-right: 1px solid rgba(255,255,255,0.1);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: var(--font-en);
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-num sup { font-size: 1rem; vertical-align: super; }
+    .stat-label {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.1em;
+    }
+    @media (max-width: 768px) {
+      .stats-inner { grid-template-columns: repeat(2, 1fr); gap: 1px; background: rgba(255,255,255,0.1); }
+      .stat-item { background: var(--green-dark); border-right: none; padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="site-header">
+  <a href="index.html" class="header-logo">
+    <span class="logo-en">ARBORÉ HOMES</span>
+    <span class="logo-jp">アルボレ・ホームズ</span>
+  </a>
+  <nav class="header-nav">
+    <a href="concept.html">Concept</a>
+    <a href="works.html">Works</a>
+    <a href="plans.html">Plans</a>
+    <a href="voice.html">Voice</a>
+    <a href="company.html">Company</a>
+  </nav>
+  <a href="contact.html" class="header-cta">お問い合わせ</a>
+  <button class="hamburger" aria-label="メニュー">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav">
+  <button class="mobile-nav-close">✕</button>
+  <a href="index.html">Home</a>
+  <a href="concept.html">Concept</a>
+  <a href="works.html">Works</a>
+  <a href="plans.html">Plans</a>
+  <a href="voice.html">Voice</a>
+  <a href="company.html">Company</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1920&q=85');"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-label">Natural Wood Homes</p>
+    <h1 class="hero-title">木と暮らす、<br>森と生きる。</h1>
+    <p class="hero-sub">国産無垢材にこだわった、自然素材100%の注文住宅</p>
+    <div class="hero-btns">
+      <a href="works.html" class="btn-primary">施工事例を見る</a>
+      <a href="contact.html" class="btn-outline">資料請求・お問い合わせ</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat-item fade-up">
+      <div class="stat-num">650<sup>+</sup></div>
+      <div class="stat-label">累計施工棟数</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-num">17</div>
+      <div class="stat-label">創業年数</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-num">30</div>
+      <div class="stat-label">年間アフターサポート</div>
+    </div>
+    <div class="stat-item fade-up">
+      <div class="stat-num">98<sup>%</sup></div>
+      <div class="stat-label">顧客満足度</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FEATURES ========== -->
+<section class="section features">
+  <div class="section-inner">
+    <div class="section-head">
+      <p class="section-label">Our Promise</p>
+      <h2 class="section-title">ARBORÉ HOMESが<br>大切にしていること</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item fade-up">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M24 4C24 4 8 16 8 28a16 16 0 0032 0C40 16 24 4 24 4z"/>
+          <path d="M24 20v12M18 26h12"/>
+        </svg>
+        <div class="feature-num">01</div>
+        <h3 class="feature-title">国産無垢材の<br>こだわり</h3>
+        <p class="feature-text">長野・岐阜の山から厳選した国産無垢材のみを使用。職人が一本一本手で選び、自然の呼吸を感じられる住まいをつくります。</p>
+      </div>
+      <div class="feature-item fade-up">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="8" y="20" width="32" height="24" rx="2"/>
+          <path d="M4 20L24 4l20 16"/>
+          <path d="M20 44V32h8v12"/>
+        </svg>
+        <div class="feature-num">02</div>
+        <h3 class="feature-title">職人による<br>手仕事施工</h3>
+        <p class="feature-text">大工・左官・建具師など各分野のプロが連携。機械では再現できない温もりと精度を、熟練の技で実現します。</p>
+      </div>
+      <div class="feature-item fade-up">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="24" cy="24" r="18"/>
+          <path d="M24 12v12l8 4"/>
+          <path d="M14 36l4-4"/>
+        </svg>
+        <div class="feature-num">03</div>
+        <h3 class="feature-title">ZEH対応・<br>省エネ設計</h3>
+        <p class="feature-text">高断熱・高気密設計とZEH基準をクリアした省エネ仕様。光熱費を抑えながら、年間を通して快適な室温を保ちます。</p>
+      </div>
+      <div class="feature-item fade-up">
+        <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 40V24M36 40V16M24 40V8"/>
+          <path d="M8 40h32"/>
+        </svg>
+        <div class="feature-num">04</div>
+        <h3 class="feature-title">30年間の<br>アフターサポート</h3>
+        <p class="feature-text">引き渡し後も専任担当者がサポート。定期点検・24時間緊急対応・リフォーム相談まで、30年間安心をお届けします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WORKS PICKUP ========== -->
+<section class="section" style="background: var(--cream);">
+  <div class="section-inner">
+    <div class="section-head" style="display:flex; justify-content:space-between; align-items:flex-end;">
+      <div>
+        <p class="section-label">Works</p>
+        <h2 class="section-title">施工事例</h2>
+        <p class="section-desc">自然素材が息づく、ARBORÉ HOMESの建築実例をご覧ください。</p>
+      </div>
+      <a href="works.html" class="btn-text" style="flex-shrink:0; margin-left:40px; margin-bottom:8px;">View All <span class="arrow">→</span></a>
+    </div>
+    <div class="works-grid">
+      <div class="work-card fade-up">
+        <img class="work-img" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Forest Villa 長野・T邸">
+        <div class="work-overlay">
+          <div class="work-info">
+            <p class="work-tag">FORESTA / 長野市</p>
+            <p class="work-name">森と対話する平屋・T邸</p>
+          </div>
+        </div>
+      </div>
+      <div class="work-card fade-up">
+        <img class="work-img" src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=600&q=80" alt="木の家・K邸">
+        <div class="work-overlay">
+          <div class="work-info">
+            <p class="work-tag">BOSCO / 松本市</p>
+            <p class="work-name">吹き抜けリビングの家・K邸</p>
+          </div>
+        </div>
+      </div>
+      <div class="work-card fade-up">
+        <img class="work-img" src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=600&q=80" alt="モダン住宅・M邸">
+        <div class="work-overlay">
+          <div class="work-info">
+            <p class="work-tag">SELVA / 東京都</p>
+            <p class="work-name">都市に緑を呼ぶ家・M邸</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PLANS ========== -->
+<section class="section plans">
+  <div class="section-inner">
+    <div class="section-head">
+      <p class="section-label">Our Plans</p>
+      <h2 class="section-title">商品プラン</h2>
+      <p class="section-desc">ライフスタイルに合わせた3つのプランをご用意しています。</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card fade-up">
+        <div class="plan-name-en">BOSCO</div>
+        <div class="plan-name-jp">コンパクト平屋スタイル</div>
+        <div class="plan-price">坪単価</div>
+        <div class="plan-price-val">90<span>万円〜</span></div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li>延床面積：25〜35坪</li>
+          <li>平屋スタイル対応</li>
+          <li>国産無垢材仕様</li>
+          <li>ZEH対応</li>
+          <li>30年保証</li>
+        </ul>
+        <a href="plans.html" class="plan-btn">詳細を見る</a>
+      </div>
+      <div class="plan-card featured fade-up">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name-en">FORESTA</div>
+        <div class="plan-name-jp">吹き抜け×無垢の大空間</div>
+        <div class="plan-price">坪単価</div>
+        <div class="plan-price-val">110<span>万円〜</span></div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li>延床面積：35〜50坪</li>
+          <li>吹き抜け・大開口設計</li>
+          <li>国産無垢材フル仕様</li>
+          <li>ZEH+対応</li>
+          <li>30年保証＋定期点検</li>
+        </ul>
+        <a href="plans.html" class="plan-btn">詳細を見る</a>
+      </div>
+      <div class="plan-card fade-up">
+        <div class="plan-name-en">SELVA</div>
+        <div class="plan-name-jp">完全フルオーダープレミアム</div>
+        <div class="plan-price">坪単価</div>
+        <div class="plan-price-val">140<span>万円〜</span></div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li>完全自由設計</li>
+          <li>建築家との共同デザイン</li>
+          <li>希少無垢材・自然塗料</li>
+          <li>スマートホーム対応</li>
+          <li>50年長期保証</li>
+        </ul>
+        <a href="plans.html" class="plan-btn">詳細を見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== VOICE ========== -->
+<section class="section voice">
+  <div class="section-inner">
+    <div class="section-head center">
+      <p class="section-label">Customer Voice</p>
+      <h2 class="section-title">お客様の声</h2>
+      <p class="section-desc">ARBORÉ HOMESで家を建てたお客様からのメッセージです。</p>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card fade-up">
+        <div class="voice-quote">"</div>
+        <p class="voice-text">無垢の床を素足で歩くたびに、あの感触が好きで家に帰るのが楽しくなりました。最初は価格が気になりましたが、担当の方が丁寧に予算の相談に乗ってくれて、理想以上の家が完成しました。</p>
+        <div class="voice-author">
+          <div class="voice-avatar" style="background: var(--green-pale); display:flex; align-items:center; justify-content:center; font-size:1.2rem;">🌿</div>
+          <div>
+            <div class="voice-name">T.K 様・ご夫婦</div>
+            <div class="voice-detail">長野市 / FORESTA / 延床42坪</div>
+          </div>
+        </div>
+        <span class="voice-tag">2024年入居</span>
+      </div>
+      <div class="voice-card fade-up">
+        <div class="voice-quote">"</div>
+        <p class="voice-text">子供たちが「木の匂いが好き」と毎日言ってくれます。合板の家では感じられなかった温もりが、この家にはあります。職人さんの技術と誠実さが随所に見えて、本当にお願いして良かったです。</p>
+        <div class="voice-author">
+          <div class="voice-avatar" style="background: var(--green-pale); display:flex; align-items:center; justify-content:center; font-size:1.2rem;">🏡</div>
+          <div>
+            <div class="voice-name">M.S 様・ご家族</div>
+            <div class="voice-detail">松本市 / BOSCO / 延床33坪</div>
+          </div>
+        </div>
+        <span class="voice-tag">2023年入居</span>
+      </div>
+    </div>
+    <div class="works-more" style="margin-top:48px;">
+      <a href="voice.html" class="btn-text">すべての声を見る <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="gallery">
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=75" alt="キッチン">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8.56 2.75c.4 1.37.68 3.05.68 4.78C9.24 10.8 7.4 13 5 14.56"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&q=75" alt="リビング">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=75" alt="バスルーム">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=400&q=75" alt="外観">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=400&q=75" alt="木素材">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=400&q=75" alt="インテリア">
+      <div class="gallery-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="cta-banner">
+  <div class="cta-banner-inner">
+    <div class="cta-text">
+      <h2 class="cta-title">まずは、無料相談から。</h2>
+      <p class="cta-sub">資料請求・見学予約・オンライン相談、お気軽にどうぞ。</p>
+    </div>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn-green">資料請求・お問い合わせ</a>
+      <a href="works.html" class="btn-border-green">施工事例を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-en">ARBORÉ HOMES</div>
+        <div class="logo-jp">アルボレ・ホームズ</div>
+        <p>国産無垢材にこだわった自然素材100%の注文住宅。長野県松本市を拠点に、累計650棟以上の家づくりを手がけてきました。</p>
+        <div class="footer-contact-info">
+          <span>お電話でのお問い合わせ</span>
+          <a href="tel:0263000000" class="tel">0263-00-0000</a>
+          <span>受付時間：10:00〜18:00（水曜定休）</span>
+        </div>
+      </div>
+      <div class="footer-nav-group">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="concept.html">ブランドコンセプト</a></li>
+          <li><a href="company.html">会社概要</a></li>
+          <li><a href="company.html#access">アクセス</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-group">
+        <h4>Service</h4>
+        <ul>
+          <li><a href="plans.html">商品プラン</a></li>
+          <li><a href="works.html">施工事例</a></li>
+          <li><a href="voice.html">お客様の声</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav-group">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li><a href="contact.html#catalog">資料請求</a></li>
+          <li><a href="contact.html#visit">見学予約</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">プライバシーポリシー</a>
+        <a href="#">サイトマップ</a>
+      </div>
+      <p class="copyright">&copy; 2008 ARBORÉ HOMES All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
